@@ -1,0 +1,48 @@
+{
+  "name": "claude-resume-pi",
+  "version": "0.1.0",
+  "description": "Hand a pi session to Claude Code and back. Claude takes over the session's context and writes each turn back to the pi session file, so pi carries on from where Claude stopped.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "claude-code",
+    "claude-code-plugin",
+    "session",
+    "handoff"
+  ],
+  "pi": {
+    "extensions": [
+      "./pi/claude.ts"
+    ]
+  },
+  "files": [
+    ".claude-plugin",
+    "hooks",
+    "types",
+    "scripts",
+    "pi",
+    "tsconfig.json",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "npm run test:pi && npm run test:helper",
+    "test:pi": "node --experimental-transform-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tests/pi-extension.test.ts",
+    "test:helper": "python3 -I tests/test_pi_sessions.py"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zzhan111/claude-resume-pi.git"
+  }
+}

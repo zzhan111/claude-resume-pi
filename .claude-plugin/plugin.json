@@ -1,0 +1,6 @@
+{
+  "name": "resume-pi",
+  "version": "0.1.0",
+  "description": "/resume-pi: browse and resume pi sessions, or fork one into an isolated git worktree",
+  "types": "./types/index.d.ts"
+}
