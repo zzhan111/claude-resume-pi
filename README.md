@@ -56,7 +56,7 @@ Separate several plugin folders with `:` (`;` on Windows). To try it once: `clau
 **pi half.**
 
 ```bash
-pi install npm:claude-resume-pi
+pi install git:github.com/zzhan111/claude-resume-pi
 ```
 
 Or without installing: `pi -e ~/claude-resume-pi/pi/claude.ts`. Then `/reload`.

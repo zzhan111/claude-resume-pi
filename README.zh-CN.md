@@ -56,7 +56,7 @@ git clone https://github.com/zzhan111/claude-resume-pi ~/claude-resume-pi
 **pi 这一半：**
 
 ```bash
-pi install npm:claude-resume-pi
+pi install git:github.com/zzhan111/claude-resume-pi
 ```
 
 不安装试用：`pi -e ~/claude-resume-pi/pi/claude.ts`。然后 `/reload`。
